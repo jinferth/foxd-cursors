@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<title>10 精确选择 - Crosshair</title>
+<path d="M64 14 C75 -2 99 4 101 31 C122 26 134 62 110 76 C116 108 91 122 64 122 C37 122 12 108 18 76 C-6 62 6 26 27 31 C29 4 53 -2 64 14 Z" fill="white" fill-rule="evenodd" stroke="white" stroke-width="7.4"/>
+<path d="M64 14 C75 -2 99 4 101 31 C122 26 134 62 110 76 C116 108 91 122 64 122 C37 122 12 108 18 76 C-6 62 6 26 27 31 C29 4 53 -2 64 14 Z" fill="#fffefe" fill-rule="evenodd" stroke="#110e14" stroke-width="4.6"/>
+<g transform="rotate(-32 26 54)">
+<ellipse cx="26" cy="54" rx="11.5" ry="14" fill="#9a99a1" stroke="#14121a" stroke-width="2.8">
+<animate attributeName="fill" dur="2.4s" repeatCount="indefinite" values="#9a99a1;#ff88b1;#9a99a1;#ff88b1;#9a99a1"/>
+</ellipse>
+</g>
+<g transform="rotate(-10 48 32)">
+<ellipse cx="48" cy="32" rx="11.5" ry="14" fill="#9a99a1" stroke="#14121a" stroke-width="2.8">
+<animate attributeName="fill" dur="2.4s" repeatCount="indefinite" values="#9a99a1;#ff88b1;#9a99a1;#ff88b1;#9a99a1"/>
+</ellipse>
+</g>
+<g transform="rotate(10 80 32)">
+<ellipse cx="80" cy="32" rx="11.5" ry="14" fill="#9a99a1" stroke="#14121a" stroke-width="2.8">
+<animate attributeName="fill" dur="2.4s" repeatCount="indefinite" values="#9a99a1;#ff88b1;#9a99a1;#ff88b1;#9a99a1"/>
+</ellipse>
+</g>
+<g transform="rotate(32 102 54)">
+<ellipse cx="102" cy="54" rx="11.5" ry="14" fill="#9a99a1" stroke="#14121a" stroke-width="2.8">
+<animate attributeName="fill" dur="2.4s" repeatCount="indefinite" values="#9a99a1;#ff88b1;#9a99a1;#ff88b1;#9a99a1"/>
+</ellipse>
+</g>
+<path d="M64 51 Q78 51 83 67 C104 66 100 112 69 100 Q64 98 59 100 C28 112 24 66 45 67 Q50 51 64 51Z" fill="#99989d" fill-rule="evenodd" stroke="#161319" stroke-width="3"/>
+<path d="M45 78 H85 M65 59 V96" fill="none" fill-rule="evenodd" stroke="white" stroke-width="6" stroke-linecap="round"/>
+<path d="M45 78 H85 M65 59 V96" fill="none" fill-rule="evenodd" stroke="#0c0a10" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

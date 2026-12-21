@@ -1,0 +1,7 @@
+*.ani binary
+*.cur binary
+*.gif binary
+*.svg -text
+*.html -text
+*.txt -text
+*.md text eol=lf

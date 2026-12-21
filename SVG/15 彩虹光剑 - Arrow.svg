@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<title>15 彩虹光剑 - Arrow</title>
+<g transform="scale(2)">
+<g transform="rotate(-37 32 32)">
+<path d="M25.5 33 V7.4 L32 -2.5 L38.5 7.4 V33Z M13.6 32 Q19.6 32.5 21.3 25.9 Q21.9 23.7 24.5 25.4 L32 30.3 L39.5 25.4 Q42.1 23.7 42.7 25.9 Q44.4 32.5 50.4 32 Q53 32 50.4 35.7 Q47.7 38.3 49 42 Q49.8 44.9 46.1 43.4 Q40 40.3 36 44 L36 54 L39 58 L37 64 L32 66 L27 64 L25 58 L28 54 L28 44 Q24 40.3 17.9 43.4 Q14.2 44.9 15 42 Q16.3 38.3 13.6 35.7 Q11.1 32 13.6 32Z" fill="white" fill-rule="evenodd" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#9693a6"/>
+<stop offset="0.17" stop-color="#ffffff"/>
+<stop offset="0.36" stop-color="#dfebf7"/>
+<stop offset="0.61" stop-color="#a4a5b5"/>
+<stop offset="0.77" stop-color="#6d657b"/>
+<stop offset="1" stop-color="#c7e5ff"/>
+</linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.0" stop-color="#a268ff">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#a268ff;#8e64ff;#7a61ff;#665dff;#4478ff;#2292ff;#00adff;#03c5fa;#06dcf4;#09f4ef;#3ef8d1;#74fbb3;#a9ff95;#c6f68d;#e2ee84;#ffe57c;#ffc977;#ffae72;#ff926d;#ff7c74;#ff667c;#ff5083;#e058ac;#c160d6;#a268ff"/>
+</stop>
+<stop offset="0.05" stop-color="#8f64ff">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#8f64ff;#7b61ff;#675dff;#4577ff;#2391ff;#01acff;#03c4fa;#06dbf5;#09f3ef;#3cf8d2;#72fbb4;#a7ff96;#c5f78d;#e1ee85;#fee57c;#ffca77;#ffaf72;#ff936d;#ff7d74;#ff677b;#ff5183;#e158ab;#c260d4;#a368fd;#8f64ff"/>
+</stop>
+<stop offset="0.1" stop-color="#7c61ff">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#7c61ff;#685dff;#4776ff;#2590ff;#03abff;#03c3fa;#06daf5;#09f2ef;#3af7d3;#6ffbb5;#a5ff97;#c3f78d;#e0ee85;#fde67d;#ffcc77;#ffb072;#ff946d;#ff7e74;#ff687b;#ff5282;#e257a9;#c35fd2;#a467fc;#9065ff;#7c61ff"/>
+</stop>
+<stop offset="0.15" stop-color="#685dff">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#685dff;#4874ff;#268fff;#04aaff;#03c2fa;#06d9f5;#09f1f0;#38f7d5;#6dfbb7;#a3ff99;#c2f78e;#dfef85;#fce67d;#ffcd78;#ffb173;#ff956e;#ff7f73;#ff697b;#ff5382;#e457a7;#c55fd1;#a667fa;#9065ff;#7c61ff;#685dff"/>
+</stop>
+<stop offset="0.2" stop-color="#4973ff">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#4973ff;#278eff;#05a9ff;#03c1fb;#06d9f5;#09f0f0;#36f7d6;#6bfbb8;#a0fe9a;#c1f88e;#deef86;#fae67d;#ffce78;#ffb273;#ff966e;#ff8073;#ff6a7a;#ff5482;#e557a6;#c65fcf;#a767f8;#9165ff;#7d61ff;#695eff;#4973ff"/>
+</stop>
+<stop offset="0.25" stop-color="#298dff">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#298dff;#07a8ff;#02c0fb;#05d8f5;#08eff0;#34f7d7;#69fbb9;#9efe9b;#c0f88e;#ddef86;#f9e77e;#ffcf78;#ffb373;#ff986e;#ff8073;#ff6a7a;#ff5482;#e656a4;#c75ecd;#a866f7;#9265ff;#7e61ff;#6a5eff;#4b72ff;#298dff"/>
+</stop>
+<stop offset="0.3" stop-color="#08a7ff">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#08a7ff;#02bffb;#05d7f6;#08eef0;#32f7d8;#67faba;#9cfe9c;#bff88f;#dbf086;#f8e77e;#ffd078;#ffb473;#ff996e;#ff8173;#ff6b7a;#ff5581;#e756a2;#c85ecc;#a966f5;#9365ff;#7f62ff;#6b5eff;#4c71ff;#2a8cff;#08a7ff"/>
+</stop>
+<stop offset="0.35" stop-color="#02befb">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#02befb;#05d6f6;#08edf0;#2ff7d9;#65fabb;#9afe9d;#bef98f;#daf087;#f7e77e;#ffd178;#ffb573;#ff9a6e;#ff8272;#ff6c7a;#ff5681;#e956a1;#ca5eca;#ab66f3;#9465ff;#8062ff;#6c5eff;#4e70ff;#2c8bff;#0aa6ff;#02befb"/>
+</stop>
+<stop offset="0.4" stop-color="#05d5f6">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#05d5f6;#08ecf1;#2df6db;#63fabd;#98fe9f;#bcf98f;#d9f087;#f6e87f;#ffd279;#ffb774;#ff9b6f;#ff8372;#ff6d79;#ff5781;#ea559f;#cb5dc8;#ac65f2;#9466ff;#8062ff;#6c5eff;#4f6fff;#2d8aff;#0ba4ff;#02bdfb;#05d5f6"/>
+</stop>
+<stop offset="0.45" stop-color="#08ebf1">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#08ebf1;#2bf6dc;#60fabe;#96fea0;#bbf990;#d8f187;#f5e87f;#ffd379;#ffb874;#ff9c6f;#ff8472;#ff6e79;#ff5880;#eb559d;#cc5dc7;#ad65f0;#9566ff;#8162ff;#6d5eff;#506eff;#2e89ff;#0ca3ff;#02bcfc;#05d4f6;#08ebf1"/>
+</stop>
+<stop offset="0.5" stop-color="#29f6dd">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#29f6dd;#5efabf;#94fea1;#bafa90;#d7f188;#f4e87f;#ffd479;#ffb974;#ff9d6f;#ff8571;#ff6f79;#ff5980;#ec559c;#cd5dc5;#ae65ee;#9666ff;#8262ff;#6e5eff;#526dff;#3088ff;#0ea2ff;#02bbfc;#05d3f6;#08ebf1;#29f6dd"/>
+</stop>
+<stop offset="0.55" stop-color="#5cfac0">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#5cfac0;#92fda2;#b9fa90;#d6f188;#f2e980;#ffd679;#ffba74;#ff9e6f;#ff8671;#ff7078;#ff5a80;#ee549a;#cf5cc3;#b064ed;#9766ff;#8362ff;#6f5fff;#536cff;#3187ff;#0fa1ff;#02bafc;#05d2f7;#08eaf1;#27f6de;#5cfac0"/>
+</stop>
+<stop offset="0.6" stop-color="#8ffda3">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#8ffda3;#b8fa91;#d5f288;#f1e980;#ffd779;#ffbb74;#ff9f6f;#ff8771;#ff7178;#ff5b7f;#ef5498;#d05cc2;#b164eb;#9866ff;#8462ff;#705fff;#546bff;#3286ff;#10a0ff;#02b9fc;#05d1f7;#08e9f2;#25f6df;#5afac1;#8ffda3"/>
+</stop>
+<stop offset="0.65" stop-color="#b7fb91">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#b7fb91;#d3f289;#f0ea80;#ffd87a;#ffbc75;#ffa070;#ff8771;#ff7178;#ff5b7f;#f05497;#d15cc0;#b264ea;#9866ff;#8463ff;#705fff;#566aff;#3484ff;#129fff;#01b8fc;#04d0f7;#07e8f2;#23f6e1;#58f9c3;#8dfda5;#b7fb91"/>
+</stop>
+<stop offset="0.7" stop-color="#d2f389">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#d2f389;#efea81;#ffd97a;#ffbd75;#ffa170;#ff8870;#ff7278;#ff5c7f;#f15495;#d25cbf;#b364e8;#9966ff;#8563ff;#715fff;#5769ff;#3583ff;#139eff;#01b7fd;#04cff7;#07e7f2;#20f6e2;#56f9c4;#8bfda6;#b6fb91;#d2f389"/>
+</stop>
+<stop offset="0.75" stop-color="#eeea81">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#eeea81;#ffda7a;#ffbe75;#ffa370;#ff8970;#ff7377;#ff5d7f;#f35394;#d45bbd;#b563e6;#9a67ff;#8663ff;#725fff;#5868ff;#3682ff;#149dff;#01b6fd;#04cef8;#07e6f2;#1ef5e3;#54f9c5;#89fda7;#b4fc92;#d1f389;#eeea81"/>
+</stop>
+<stop offset="0.8" stop-color="#ffdb7a">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#ffdb7a;#ffbf75;#ffa470;#ff8a70;#ff7477;#ff5e7e;#f45392;#d55bbb;#b663e5;#9b67ff;#8763ff;#735fff;#5a67ff;#3881ff;#169cff;#01b6fd;#04cdf8;#07e5f2;#1cf5e4;#52f9c6;#87fda8;#b3fc92;#d0f38a;#edeb81;#ffdb7a"/>
+</stop>
+<stop offset="0.85" stop-color="#ffc075">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#ffc075;#ffa570;#ff8b6f;#ff7577;#ff5f7e;#f55390;#d65bba;#b763e3;#9c67ff;#8863ff;#745fff;#5b66ff;#3980ff;#179bff;#01b5fd;#04ccf8;#07e4f3;#1af5e5;#4ff9c7;#85fda9;#b2fc92;#cff48a;#eceb82;#ffdc7a;#ffc075"/>
+</stop>
+<stop offset="0.9" stop-color="#ffa671">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#ffa671;#ff8c6f;#ff7676;#ff607e;#f6528f;#d75ab8;#b862e1;#9c67ff;#8863ff;#7460ff;#5c64ff;#3a7fff;#189aff;#01b4fe;#04cbf8;#07e3f3;#18f5e7;#4df9c9;#83fcab;#b1fd93;#cef48a;#eaeb82;#ffdd7b;#ffc276;#ffa671"/>
+</stop>
+<stop offset="0.95" stop-color="#ff8d6f">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#ff8d6f;#ff7776;#ff617d;#f8528d;#d95ab6;#ba62e0;#9d67ff;#8963ff;#7560ff;#5e63ff;#3c7eff;#1a99ff;#01b3fe;#04caf8;#07e2f3;#16f5e8;#4bf9ca;#80fcac;#b0fd93;#cdf48b;#e9ec82;#ffde7b;#ffc376;#ffa771;#ff8d6f"/>
+</stop>
+<stop offset="1.0" stop-color="#ff7876">
+<animate attributeName="stop-color" dur="2.4s" repeatCount="indefinite" values="#ff7876;#ff627d;#f9528b;#da5ab5;#bb62de;#9e67ff;#8a64ff;#7660ff;#5f62ff;#3d7dff;#1b98ff;#01b2fe;#04c9f9;#07e1f3;#14f5e9;#49f8cb;#7efcad;#affd93;#cbf58b;#e8ec83;#ffdf7b;#ffc476;#ffa871;#ff8e6e;#ff7876"/>
+</stop>
+</linearGradient>
+<linearGradient id="gem" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffce3f"/>
+<stop offset="0.45" stop-color="#ff6139"/>
+<stop offset="1" stop-color="#ff1764"/>
+</linearGradient>
+</defs>
+<g transform="rotate(-37 32 32)">
+<path d="M25.5 33 V7.4 L32 -2.5 L38.5 7.4 V33Z" fill="url(#light)" stroke="#211823" stroke-width="2.15" />
+<path d="M28.3 23 V8.2 L31.8 2.6" fill="none" stroke="#ffffff" stroke-width="1.75" opacity=".82"/>
+<path d="M27 37 L28 56 L36 56 L37 37Z" fill="url(#metal)" stroke="#211823" stroke-width="2.1" />
+<path d="M25 58 L28 54 L36 54 L39 58 L37 64 L32 66 L27 64Z" fill="url(#gem)" stroke="#211823" stroke-width="2" />
+<path d="M25.9 58 L31.5 59 L38 58 M31.5 59 L32 65 M28 54.9 L31.5 59 L35.6 54.9" fill="none" stroke="#ffb236" stroke-width="1.16" />
+<path d="M28.6 57.8 L29.5 56.8" fill="none" stroke="white" stroke-width="1.6" />
+<path d="M13.6 32 Q19.6 32.5 21.3 25.9 Q21.9 23.7 24.5 25.4 L32 30.3 L39.5 25.4 Q42.1 23.7 42.7 25.9 Q44.4 32.5 50.4 32 Q53 32 50.4 35.7 Q47.7 38.3 49 42 Q49.8 44.9 46.1 43.4 Q40 40.3 36 44 L32 46 L28 44 Q24 40.3 17.9 43.4 Q14.2 44.9 15 42 Q16.3 38.3 13.6 35.7 Q11.1 32 13.6 32Z" fill="url(#metal)" stroke="#211823" stroke-width="2.28" />
+<path d="M21 34.6 L24 29.6 L32 35 L40 29.6 L43 34.6 Q37.2 35.8 32 43.1 Q26.8 35.8 21 34.6Z" fill="url(#gem)" stroke="#7a2526" stroke-width="1.45" />
+<path d="M25 33.3 L32 38.7 L39 33.3" fill="none" stroke="#ffda53" stroke-width="1.5" />
+<ellipse cx="27.2" cy="34.9" rx="1.03" ry="1.03" fill="white" stroke="none" stroke-width="1"/>
+<ellipse cx="37.2" cy="34.6" rx="0.9" ry="0.9" fill="white" stroke="none" stroke-width="1"/>
+<ellipse cx="32" cy="48.5" rx="1.65" ry="1.65" fill="#ffe78e" stroke="#211823" stroke-width="0.99"/>
+</g>
+</g>
+</svg>
