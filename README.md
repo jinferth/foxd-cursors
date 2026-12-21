@@ -6,6 +6,18 @@
 
 ![狐小D 的 15 款光标动画，含眨眼、流光、爪印与彩虹光剑](preview/foxd.gif)
 
+## Windows 11 实机演示
+
+在本地测试窗口中直接加载已安装的 `.ani` 文件，使用 Windows 窗口捕获记录操作。截图保留了当时的动态光标，点击图片可查看原图。
+
+| ① 光剑点击 | ② 文本输入 |
+| :--- | :--- |
+| [![光剑点击靶心，窗口记录第 10 次命中](preview/windows/arrow.png)](preview/windows/arrow.png) | [![狐小D 文本指针位于深色输入框中，右上角显示 17 个字符](preview/windows/text.png)](preview/windows/text.png) |
+| 剑尖命中靶心。图中这一次的落点在中心左侧 1 像素。 | 在末尾输入感叹号，字符计数从 16 变为 17。 |
+| **③ 链接点击** | **④ 水平拖动** |
+| [![指尖点击链接后，右侧显示套装详情](preview/windows/link.png)](preview/windows/link.png) | [![狐小D 横向双箭头停在移动后的分隔条上](preview/windows/resize.png)](preview/windows/resize.png) |
+| 点击链接可展开或收起详情。图中右侧已列出三种格式。 | 拖动分隔条后，左栏宽 541 像素，右栏宽 331 像素。 |
+
 ## 先试用
 
 解压后，用 Edge 或 Chrome 打开 **狐小D动态光标预览.html**。选中一款光标，把鼠标移入深浅色区域，点击蓝色靶心。预览页可以切换 32、48 和 64 像素，离线运行，不会更改系统设置。
