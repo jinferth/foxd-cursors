@@ -1,12 +1,20 @@
-# 狐小D · Windows 动态光标 V2
+# 狐小D V3 · Windows 动态光标
 
-15 款动态光标，两种主指针。V2 沿用参考图中的狐小D形象、服装、王冠和姿势，增强耳朵、披风、表情和光效的动作，并提供可选的 Windows 桌面点击反馈。
+[**下载 V3 完整试用包**](https://github.com/jinferth/foxd-cursors/releases/download/v3.0.0/FoxD-Cursors-v3.0.0.zip) · [使用说明](使用说明.txt) · [V2 发布页](https://github.com/jinferth/foxd-cursors/releases/tag/v2.0.0)
 
-**[下载 V2 完整套装 ZIP](https://github.com/jinferth/foxd-cursors/releases/download/v2.0.0/FoxD-Cursors-v2.0.0.zip)** · [v2.0.0 发布说明](https://github.com/jinferth/foxd-cursors/releases/tag/v2.0.0) · [V1 下载](https://github.com/jinferth/foxd-cursors/releases/tag/v1.0.0)
+![狐小D V3 全部 15 款动态光标](preview/foxd-v3.gif)
 
-![狐小D V2 的 15 款动态光标](preview/foxd-v2.gif)
+## V3 试用与安装
 
-## V2 更新内容
+沿用狐小D的王冠、白狐头套和披风。新版加大双耳与披风的动作，强化浅色外沿，在彩虹光剑旁加入三色星光。每轮 2 秒、40 帧，支持 32、40、48 和 64 像素。
+
+1. 完整解压上方 ZIP。双击「完整体验15款.exe」，从左侧选择光标后移入右侧区域试用。
+2. 用浏览器打开包里的 HTML，可逐款对比 V2 和 V3。
+3. 打开「安装与恢复.exe」选择「安装并试用」。推荐 48 像素，可勾选点击反馈。需要切回原方案时点「恢复原光标」。
+
+安装器应用 13 个系统位置。15 号光剑与 01 号抱箭头共用主指针位置，14 号为备用。程序未签名，随包附有 [C# 源码](源码/)。
+
+## V2 历史版本
 
 | 功能 | V1 | V2 |
 | --- | --- | --- |
@@ -16,13 +24,13 @@
 | 忙碌 | 进度弧依次亮起 | 金色进度弧旋转、小鸡摇摆 |
 | 鼠标交互 | 系统光标状态切换 | 可选点击反馈，支持左右键、连击及拖动 |
 
-## Windows 11 实机演示
+## V2 Windows 11 实机演示
 
 在安装 V2 后使用 Windows 测试窗口点击靶心，屏幕捕获记录了实际光剑和金色点击光环。测试时基础指针尺寸为 48 像素。
 
 [![V2 彩虹光剑命中靶心，金色星光环绕点击点](preview/windows/v2-click.png)](preview/windows/v2-click.png)
 
-## 交互预览
+## V2 交互预览
 
 从 V2 下载包解压后，用 Edge 或 Chrome 打开 **狐小D V2 完整交互预览.html**。可以逐项比较 V1、V2 动效，在浅色与深色背景中选择 32、48、64 像素，体验左键、右键、连击和拖动反馈。页面支持离线运行。
 
@@ -66,11 +74,11 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| [ANI](ANI/) | 15 个 V2 Windows 动态光标，40 帧，2 秒循环，内置 32、40、48、64 像素 |
-| [SVG](SVG/) | 15 个 V2 可编辑的 SVG 矢量动画 |
+| [ANI](ANI/) | 15 个 V3 Windows 动态光标，40 帧，2 秒循环，内置 32、40、48、64 像素 |
+| [SVG](SVG/) | V2 矢量动画参考文件 |
 | [源码](源码/) | 点击反馈 C# 程序源码 |
 | [CUR](CUR/) | V1 静态备用光标 |
-| [使用说明 V2](使用说明.txt) | 完整安装及恢复说明 |
+| [使用说明 V3](使用说明.txt) | 完整安装及恢复说明 |
 
 SVG 可以在支持 SMIL 的浏览器中播放，部分设计软件只显示第一帧。少数应用会使用自己的鼠标光标。
 
