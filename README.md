@@ -8,6 +8,8 @@
 
 [下载离线互动预览](https://github.com/jinferth/foxd-cursors/raw/refs/heads/main/preview/ronghao/seasons.html) · [查看 15 款动态光标](preview/ronghao/seasons.gif)
 
+🎁 **隐藏彩蛋**　打开互动预览，快速连点标题「李荣浩 · 巡演四季」三次，解锁 13 张巡演插画。用左右方向键翻页，按 Esc 退出。
+
 下载 HTML 后，用浏览器打开。选中一款光标，移入试用区，点击靶心测试落点。试用仅在页面内生效。
 
 ![巡演四季的 15 款动态光标](preview/ronghao/seasons.gif)
