@@ -4,6 +4,14 @@
 
 ![狐小D V3 全部 15 款动态光标](preview/foxd-v3.gif)
 
+## 李荣浩 · 巡演四季
+
+[下载离线互动预览](https://github.com/jinferth/foxd-cursors/raw/refs/heads/main/preview/ronghao/seasons.html) · [查看 15 款动态光标](preview/ronghao/seasons.gif)
+
+下载 HTML 后，用浏览器打开。选中一款光标，移入试用区，点击靶心测试落点。试用仅在页面内生效。
+
+![巡演四季的 15 款动态光标](preview/ronghao/seasons.gif)
+
 ## V3 试用与安装
 
 沿用狐小D的王冠、白狐头套和披风。新版加大双耳与披风的动作，强化浅色外沿，在彩虹光剑旁加入三色星光。每轮 2 秒、40 帧，支持 32、40、48 和 64 像素。
