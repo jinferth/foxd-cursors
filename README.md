@@ -4,6 +4,14 @@
 
 ![狐小D V3 全部 15 款动态光标](preview/foxd-v3.gif)
 
+## 薛之谦 · 红衣日记与银夜舞台
+
+[下载双主题互动预览（约 35 MB）](https://github.com/jinferth/foxd-cursors/raw/refs/heads/main/preview/joker/duo.html) · [红衣日记动图](preview/joker/day.gif) · [银夜舞台动图](preview/joker/night.gif)
+
+用浏览器打开下载的 HTML，点击顶部按钮切换主题。每套有 15 款动态光标，可在页面内试用。
+
+🎁 快速连点标题三次，打开当前主题的隐藏相册。用左右方向键翻页，按 Esc 退出。
+
 ## 李荣浩 · 巡演四季
 
 [下载离线互动预览](https://github.com/jinferth/foxd-cursors/raw/refs/heads/main/preview/ronghao/seasons.html) · [查看 15 款动态光标](preview/ronghao/seasons.gif)
